@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The website plan for HAPI, the Hub for Public APIs.">
+    <meta name="author" content="Hugo Almeida">
+    <title>HAPI | Site Plan</title>
+    <link rel="stylesheet" href="styles/site-plan.css">
+</head>
+<body>
+    <header class="site-header">
+        <p class="eyebrow">WDD 231 · Individual Project</p>
+        <h1>HAPI <span>Site Plan</span></h1>
+        <p class="intro">A blueprint for a friendly, searchable directory of public APIs.</p>
+    </header>
+
+    <main>
+        <section class="plan-section" aria-labelledby="name-heading">
+            <h2 id="name-heading">Site Name</h2>
+            <h3>HAPI — Hub for Public APIs</h3>
+            <p>HAPI is a short, memorable name that describes the site's purpose: helping developers find public APIs. It also suggests an approachable starting point for people exploring what they can build.</p>
+            <p><strong>Optional domain:</strong> hapi.dev (subject to availability)</p>
+        </section>
+
+        <section class="plan-section" aria-labelledby="purpose-heading">
+            <h2 id="purpose-heading">Site Purpose</h2>
+            <p>HAPI helps developers discover public APIs for their projects. Visitors can browse a starter catalog, search by name or description, filter listings by topic, and follow links to official API documentation. The site also explains the project and provides a form to suggest APIs for future catalog updates.</p>
+        </section>
+
+        <section class="plan-section" aria-labelledby="scenarios-heading">
+            <h2 id="scenarios-heading">Scenarios</h2>
+            <ul>
+                <li>I'm building a weather app. Which public APIs provide forecast data, and where can I read their documentation?</li>
+                <li>Can I find an API for country or geography information without searching through unrelated tools?</li>
+                <li>How can I suggest a useful API that is missing from the catalog?</li>
+            </ul>
+        </section>
+
+        <section class="plan-section" aria-labelledby="colors-heading">
+            <h2 id="colors-heading">Color Scheme</h2>
+            <p>The plan uses the same palette as the HAPI project site.</p>
+            <ul class="color-list">
+                <li><span class="swatch navy" aria-hidden="true"></span><span><strong>Navy · #101c2c</strong><br>Header, strong section backgrounds, and primary headings.</span></li>
+                <li><span class="swatch teal" aria-hidden="true"></span><span><strong>Teal · #0b817a</strong><br>Accent color for links, highlights, and interactive emphasis.</span></li>
+                <li><span class="swatch paper" aria-hidden="true"></span><span><strong>Paper · #f7f9fb</strong><br>Main page background to keep long-form content comfortable to read.</span></li>
+                <li><span class="swatch white" aria-hidden="true"></span><span><strong>White · #ffffff</strong><br>Content panels and the white background for your wireframe sketches.</span></li>
+                <li><span class="swatch ink" aria-hidden="true"></span><span><strong>Ink · #172436</strong><br>Body text on light backgrounds.</span></li>
+                <li><span class="swatch mint" aria-hidden="true"></span><span><strong>Mint · #dcf4ee</strong><br>Soft accent surfaces such as labels and supporting callouts.</span></li>
+                <li><span class="swatch muted" aria-hidden="true"></span><span><strong>Muted · #647286</strong><br>Supporting text and captions.</span></li>
+                <li><span class="swatch line" aria-hidden="true"></span><span><strong>Line · #dce3ea</strong><br>Subtle borders around content panels.</span></li>
+            </ul>
+        </section>
+
+        <section class="plan-section" aria-labelledby="type-heading">
+            <h2 id="type-heading">Typography</h2>
+            <h3 class="font-sample">Inter, with system sans-serif fallbacks</h3>
+            <p>The site uses the Inter/system sans-serif stack throughout. Headings use a heavier weight for clear hierarchy; body copy uses a regular weight for readability. The stack is defined in the project stylesheet and falls back to system fonts when Inter is unavailable.</p>
+            <p class="type-example"><strong>Heading example:</strong> Find an API. Build something great.</p>
+            <p class="type-example">Body example: Browse by topic, find useful documentation, and get building.</p>
+        </section>
+
+        <section class="plan-section wireframe-section" aria-labelledby="wireframe-heading">
+            <h2 id="wireframe-heading">Wireframe</h2>
+            <p>These black-and-white sketches show the planned HAPI home page layout at small and large viewport sizes.</p>
+            <div class="wireframe-spaces">
+                <figure>
+                    <img class="wireframe-image" src="images/wireframe-small.png" alt="Hand-drawn wireframe of the HAPI home page in a small viewport, with a compact header, vertically stacked hero and API cards, a callout, and footer." width="326" height="654">
+                    <figcaption>Small viewport</figcaption>
+                </figure>
+                <figure>
+                    <img class="wireframe-image" src="images/wireframe-large.png" alt="Hand-drawn wireframe of the HAPI home page in a large viewport, with a horizontal header, side-by-side hero content, API cards, a callout, and footer." width="325" height="646">
+                    <figcaption>Large viewport</figcaption>
+                </figure>
+            </div>
+            <p class="wireframe-note">The sketches show the site header and navigation, hero message and call to action, API category cards, a starter-catalog callout, and footer.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>HAPI — Hub for Public APIs · WDD 231</p>
+    </footer>
+</body>
+</html>
