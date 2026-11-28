@@ -1,0 +1,126 @@
+.discover-main { padding-top: 1.5rem; }
+.discover-main .eyebrow { color: #5b4b00; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.discover-intro {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.discover-intro__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: .75rem;
+    min-height: 260px;
+    padding: 1.5rem;
+    background: var(--black);
+    color: var(--paper);
+}
+.discover-intro__copy h1 { margin: 0; color: var(--yellow); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
+.discover-intro__copy > p:not(.eyebrow) { max-width: 58ch; }
+.discover-intro__copy .eyebrow { color: var(--yellow); }
+.visit-message {
+    margin-top: .25rem;
+    padding: .65rem .85rem;
+    border-left: 4px solid var(--yellow);
+    background: rgb(255 255 255 / 10%);
+    font-weight: 700;
+}
+.city-snapshot { padding: 1.25rem; border: 1px solid var(--black); border-top: 4px solid var(--yellow); background: var(--surface); }
+.city-snapshot h2 { margin-bottom: .75rem; font-size: 1.2rem; }
+.city-snapshot dl { display: grid; gap: .65rem; }
+.city-snapshot dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .75rem; padding-bottom: .5rem; border-bottom: 1px solid #c8c2a6; }
+.city-snapshot dt { font-weight: 700; }
+.city-snapshot dd { text-align: right; }
+.city-snapshot dd span { font-size: .85rem; }
+.city-snapshot > a { display: inline-block; margin-top: .85rem; font-size: .8rem; }
+.discover-section-heading { display: flex; flex-direction: column; gap: .75rem; margin-bottom: 1rem; }
+.discover-section-heading h2 { font-size: 1.7rem; }
+.discover-section-heading > p { max-width: 60ch; }
+.discover-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "plaza"
+        "zoo"
+        "bridge"
+        "island"
+        "stadium"
+        "forest"
+        "river"
+        "tower";
+    gap: 1rem;
+}
+.discover-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    border: 1px solid #d6d1bc;
+    border-top: 4px solid var(--yellow);
+    background: var(--paper);
+    box-shadow: 0 3px 12px rgb(17 17 17 / 8%);
+}
+.discover-card h2 { margin-bottom: .65rem; font-size: 1.2rem; line-height: 1.25; }
+.discover-card--praca-brasil { grid-area: plaza; }
+.discover-card--zoo { grid-area: zoo; }
+.discover-card--ponte { grid-area: bridge; }
+.discover-card--ilha { grid-area: island; }
+.discover-card--stadium { grid-area: stadium; }
+.discover-card--forest { grid-area: forest; }
+.discover-card--viaduct { grid-area: river; }
+.discover-card--city-hall { grid-area: tower; }
+.discover-card figure { width: 100%; margin-bottom: .75rem; overflow: hidden; background: var(--surface); }
+.discover-card figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.discover-card address { font-size: .9rem; font-style: normal; font-weight: 700; }
+.discover-card > p { margin: .55rem 0 1rem; }
+.image-credits { margin-top: 1rem; border-top: 1px solid #d6d1bc; padding-top: .75rem; font-size: .8rem; }
+.image-credits summary { cursor: pointer; font-weight: 700; }
+.image-credits ul { margin: .5rem 0 0 1.25rem; }
+.image-credits li + li { margin-top: .25rem; }
+.discover-button {
+    min-height: 44px;
+    margin-top: auto;
+    padding: .6rem 1rem;
+    border: 2px solid var(--black);
+    background: var(--yellow);
+    color: var(--black);
+    font-weight: 700;
+    cursor: pointer;
+}
+.discover-button:hover { background: var(--black); color: var(--yellow); }
+
+@media (min-width: 641px) {
+    .discover-intro { grid-template-columns: 1.4fr 1fr; }
+    .discover-section-heading { flex-direction: row; align-items: end; justify-content: space-between; }
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "plaza zoo"
+            "bridge bridge"
+            "island stadium"
+            "forest river"
+            "tower tower";
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "plaza plaza zoo zoo"
+            "plaza plaza bridge island"
+            "forest stadium stadium river"
+            "forest tower tower river";
+    }
+}
+
+@media (hover: hover) and (min-width: 641px) {
+    .discover-card figure img { transition: filter .2s ease, transform .2s ease; }
+    .discover-card figure:hover img { filter: saturate(.72); transform: scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card figure img { transition: none; }
+}
