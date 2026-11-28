@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Discover Volta Redonda | Volta Redonda Chamber of Commerce</title>
-    <meta name="description" content="Discover Volta Redonda and connect with the business community in Volta Redonda, Brazil.">
+    <meta name="description" content="Discover the places, community, and business opportunities of Volta Redonda, Brazil.">
     <meta name="author" content="Hugo Almeida">
     <meta property="og:title" content="Discover Volta Redonda | Volta Redonda Chamber of Commerce">
-    <meta property="og:description" content="Discover Volta Redonda in Volta Redonda, Brazil.">
+    <meta property="og:description" content="Explore local landmarks and learn more about Volta Redonda, Brazil.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://hugolalmeida.github.io/wdd231/chamber/images/chamber-social.png">
     <meta property="og:url" content="https://hugolalmeida.github.io/wdd231/chamber/discover.html">
@@ -18,8 +18,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
     <script src="scripts/site.js" defer></script>
-    <link rel="stylesheet" href="styles/home.css">
+    <script src="scripts/discover.js" type="module"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -35,7 +36,37 @@
             </ul>
         </nav>
     </header>
-    <main id="main"><section class="coming-soon"><h1>Discover Volta Redonda</h1><p>Get to know the Steel City and its business community.</p><p>Local history, community highlights, and a gallery are coming in a future project update.</p><a class="button-link" href="directory.html">Explore the member directory</a></section></main>
+    <main id="main" class="discover-main">
+        <section class="discover-intro" aria-labelledby="discover-heading">
+            <div class="discover-intro__copy">
+                <p class="eyebrow">Explore the Steel City</p>
+                <h1 id="discover-heading">Discover Volta Redonda</h1>
+                <p>Set in the Paraíba Valley of Rio de Janeiro state, Volta Redonda pairs a strong industrial heritage with riverfront gathering places, neighborhood landmarks, and green spaces.</p>
+                <p id="visit-message" class="visit-message" role="status" aria-live="polite"></p>
+            </div>
+            <aside class="city-snapshot" aria-labelledby="snapshot-heading">
+                <h2 id="snapshot-heading">Volta Redonda at a glance</h2>
+                <dl>
+                    <div><dt>Population</dt><dd>261,563 <span>(2022 census)</span></dd></div>
+                    <div><dt>Municipal area</dt><dd>182.105 km²</dd></div>
+                    <div><dt>Setting</dt><dd>Paraíba Valley, Rio de Janeiro</dd></div>
+                </dl>
+                <a href="https://www.ibge.gov.br/cidades-e-estados/rj/volta-redonda.html" target="_blank" rel="noopener noreferrer">Source: Brazilian Institute of Geography and Statistics (IBGE)</a>
+            </aside>
+        </section>
+
+        <section class="discover-places" aria-labelledby="places-heading">
+            <div class="discover-section-heading">
+                <div>
+                    <p class="eyebrow">Places to know</p>
+                    <h2 id="places-heading">Explore the community</h2>
+                </div>
+                <p>From city squares and sports to riverside routes and native forest, these local places offer a glimpse of life in Volta Redonda.</p>
+            </div>
+            <div id="places-grid" class="discover-grid"></div>
+            <noscript><p>Enable JavaScript to load the local places and their photographs.</p></noscript>
+        </section>
+    </main>
     <footer class="site-footer">
         <div>
             <p><strong>Volta Redonda Chamber of Commerce</strong></p>
