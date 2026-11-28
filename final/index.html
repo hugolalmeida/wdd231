@@ -1,12 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Final project for WDD 231, coming in week 6.">
-  <meta name="author" content="Hugo Almeida">
-  <title>Final Project | Hugo Almeida</title>
-  <link rel="stylesheet" href="../styles/small.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover public APIs for your next project with HAPI, the Hub for Public APIs.">
+    <meta name="author" content="Hugo Almeida">
+    <meta name="theme-color" content="#101c2c">
+    <title>HAPI | Hub for Public APIs</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/app.js" defer></script>
 </head>
-<body><main><h1>Final Project</h1></main></body>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="HAPI home">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-name">HAPI<span class="brand-subtitle">Hub for Public APIs</span></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">Menu</button>
+            <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="explore.html">Explore APIs</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero content-width" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Your next project starts here</p>
+                <h1 id="hero-heading">Find an API.<br><span>Build something great.</span></h1>
+                <p class="hero-description">HAPI helps developers discover public APIs and the tools behind their next idea. Browse by topic, find useful documentation, and get building.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="explore.html">Explore the catalog</a>
+                    <a class="text-link" href="about.html">About this project</a>
+                </div>
+                <p class="hero-note">A student-built directory for curious developers.</p>
+            </div>
+            <img class="hero-art" src="images/hero_img.png" width="463" height="313" alt="Illustration of an API request, with Weather, Geography, and Development labels.">
+        </section>
+
+        <section class="category-section content-width" aria-labelledby="category-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Explore by interest</p>
+                    <h2 id="category-heading">What are you building?</h2>
+                </div>
+                <a class="text-link" href="explore.html">View all APIs</a>
+            </div>
+            <div class="category-grid">
+                <a class="category-card category-weather" href="explore.html?category=weather">
+                    <span class="category-icon" aria-hidden="true">☼</span>
+                    <span class="category-title">Weather</span>
+                    <span class="category-description">Forecasts, climate, and conditions</span>
+                </a>
+                <a class="category-card category-entertainment" href="explore.html?category=entertainment">
+                    <span class="category-icon" aria-hidden="true">✦</span>
+                    <span class="category-title">Entertainment</span>
+                    <span class="category-description">Books, characters, and media</span>
+                </a>
+                <a class="category-card category-geography" href="explore.html?category=geography">
+                    <span class="category-icon" aria-hidden="true">⌖</span>
+                    <span class="category-title">Geography</span>
+                    <span class="category-description">Countries and places around the world</span>
+                </a>
+                <a class="category-card category-development" href="explore.html?category=development">
+                    <span class="category-icon" aria-hidden="true">{ }</span>
+                    <span class="category-title">Development</span>
+                    <span class="category-description">Tools and data for developers</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="starter-section">
+            <div class="starter-inner content-width">
+                <div>
+                    <p class="eyebrow">A useful place to start</p>
+                    <h2>One small idea can become a whole project.</h2>
+                    <p>Explore a starter collection of public APIs, then follow the documentation to see what you can create.</p>
+                </div>
+                <a class="button button-light" href="explore.html">Find your first API</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner content-width">
+            <a class="brand footer-brand" href="index.html" aria-label="HAPI home">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-name">HAPI<span class="brand-subtitle">Hub for Public APIs</span></span>
+            </a>
+            <p>A learning project for developers who like to explore.</p>
+            <p class="made-by">Made by <a class="text-link" href="https://hugolalmeida.github.io/hugo-almeida-portfolio/?lang=en" target="_blank" rel="noopener noreferrer">Hugo L. Almeida</a></p>
+            <p class="copyright">© <span data-current-year></span> HAPI · WDD 231</p>
+        </div>
+    </footer>
+</body>
 </html>

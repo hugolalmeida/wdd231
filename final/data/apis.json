@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Open-Meteo",
+        "category": "weather",
+        "description": "Weather forecasts and historical weather data for locations around the world.",
+        "access": "No API key",
+        "docs": "https://open-meteo.com/en/docs"
+    },
+    {
+        "name": "Open Library",
+        "category": "entertainment",
+        "description": "Search a large catalog of books, authors, and editions.",
+        "access": "No API key",
+        "docs": "https://openlibrary.org/developers/api"
+    },
+    {
+        "name": "PokéAPI",
+        "category": "entertainment",
+        "description": "Explore structured information about Pokémon, moves, abilities, and games.",
+        "access": "No API key",
+        "docs": "https://pokeapi.co/docs/v2"
+    },
+    {
+        "name": "REST Countries",
+        "category": "geography",
+        "description": "Look up country names, capitals, region details, flags, and more.",
+        "access": "No API key",
+        "docs": "https://restcountries.com/"
+    },
+    {
+        "name": "JSONPlaceholder",
+        "category": "development",
+        "description": "A simple fake REST API for practicing requests and prototyping interfaces.",
+        "access": "No API key",
+        "docs": "https://jsonplaceholder.typicode.com/guide/"
+    },
+    {
+        "name": "GitHub REST API",
+        "category": "development",
+        "description": "Work with public GitHub repositories, users, issues, and other resources.",
+        "access": "Public access",
+        "docs": "https://docs.github.com/en/rest"
+    }
+]
