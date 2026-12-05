@@ -1,0 +1,4 @@
+@media (min-width: 760px) {
+    html.js .menu-toggle { display: none; }
+    html.js .navigation:not(.open) { display: flex; }
+}
