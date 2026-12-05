@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about HAPI and suggest a public API for the catalog.">
+    <meta name="author" content="Hugo Almeida">
+    <meta name="theme-color" content="#101c2c">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HAPI">
+    <meta property="og:url" content="https://hugolalmeida.github.io/wdd231/final/about.html">
+    <meta property="og:title" content="About HAPI | Hub for Public APIs">
+    <meta property="og:description" content="Learn about HAPI and suggest a public API for the catalog.">
+    <meta property="og:image" content="https://hugolalmeida.github.io/wdd231/final/images/hero_img.png">
+    <meta property="og:image:alt" content="Illustration of an API request with weather, geography, and development labels.">
+    <title>About HAPI | Hub for Public APIs</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module" src="scripts/app.js"></script>
+    <script type="module" src="scripts/about.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="HAPI home">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-name">HAPI<span class="brand-subtitle">Hub for Public APIs</span></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">Menu</button>
+            <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore APIs</a>
+                <a href="about.html" aria-current="page">About</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main" class="content-width page-main">
+        <section class="page-intro" aria-labelledby="page-heading">
+            <p class="eyebrow">About the project</p>
+            <h1 id="page-heading">A hub for curious developers.</h1>
+            <p>HAPI (Hub for Public APIs) helps developers discover public APIs that can bring web projects to life.</p>
+        </section>
+        <div class="about-grid">
+            <section class="about-copy">
+                <h2>Why HAPI?</h2>
+                <p>I chose this project because I enjoy web development and exploring tools that help developers build useful applications. A well-documented API can turn a simple idea into an interactive experience.</p>
+                <p>Building HAPI is also a chance to practice HTML, CSS, JavaScript, JSON, and API integration while creating a resource that other developers can explore.</p>
+                <h2>Project goals</h2>
+                <ul class="goal-list">
+                    <li>Make public APIs easier to discover.</li>
+                    <li>Organize listings into clear, useful categories.</li>
+                    <li>Grow the catalog with community suggestions.</li>
+                </ul>
+            </section>
+            <section class="suggestion-panel" aria-labelledby="suggestion-heading">
+                <p class="eyebrow">Help the catalog grow</p>
+                <h2 id="suggestion-heading">Suggest an API</h2>
+                <p class="suggestion-intro">Know a useful public API? Share its details for a future catalog update.</p>
+                <form id="suggestion-form" action="suggestion.html" method="get">
+                    <p class="form-privacy-note">Your submitted details will appear in the page URL. Do not include sensitive information.</p>
+                    <label>
+                        Your name
+                        <input type="text" name="name" autocomplete="name" required>
+                    </label>
+                    <label>
+                        Email address
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label>
+                        API name
+                        <input type="text" name="apiName" required>
+                    </label>
+                    <label>
+                        API documentation URL
+                        <input type="url" name="apiUrl" placeholder="https://example.com/docs" required>
+                    </label>
+                    <label>
+                        Why do you recommend it?
+                        <textarea name="reason" rows="4" required></textarea>
+                    </label>
+                    <button class="button button-primary" type="submit">Review suggestion</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner content-width">
+            <a class="brand footer-brand" href="index.html" aria-label="HAPI home">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-name">HAPI<span class="brand-subtitle">Hub for Public APIs</span></span>
+            </a>
+            <p>A learning project for developers who like to explore.</p>
+            <p class="made-by">Made by <a class="text-link" href="https://hugolalmeida.github.io/hugo-almeida-portfolio/?lang=en" target="_blank" rel="noopener noreferrer">Hugo L. Almeida</a></p>
+            <nav class="footer-links" aria-label="Footer">
+                <a class="text-link" href="attributions.html">Attributions</a>
+            </nav>
+            <p class="copyright">© <span data-current-year></span> HAPI · WDD 231</p>
+        </div>
+    </footer>
+</body>
+</html>

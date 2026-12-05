@@ -40,5 +40,103 @@
         "description": "Work with public GitHub repositories, users, issues, and other resources.",
         "access": "Public access",
         "docs": "https://docs.github.com/en/rest"
+    },
+    {
+        "name": "OpenWeather",
+        "category": "weather",
+        "description": "Weather conditions and forecast data for locations around the world.",
+        "access": "API key required",
+        "docs": "https://openweathermap.org/api/one-call-3"
+    },
+    {
+        "name": "WeatherAPI",
+        "category": "weather",
+        "description": "Current weather, forecasts, and historical weather information.",
+        "access": "API key required",
+        "docs": "https://www.weatherapi.com/docs/"
+    },
+    {
+        "name": "National Weather Service API",
+        "category": "weather",
+        "description": "Official U.S. weather forecasts, alerts, observations, and related data.",
+        "access": "Free public access",
+        "docs": "https://www.weather.gov/documentation/services-web-api"
+    },
+    {
+        "name": "Weatherbit",
+        "category": "weather",
+        "description": "Weather forecasts, current conditions, and historical weather data.",
+        "access": "API key required",
+        "docs": "https://www.weatherbit.io/api"
+    },
+    {
+        "name": "Google Books API",
+        "category": "entertainment",
+        "description": "Search books and retrieve information about volumes and publishers.",
+        "access": "API key may be required",
+        "docs": "https://developers.google.com/books"
+    },
+    {
+        "name": "TVmaze",
+        "category": "entertainment",
+        "description": "Browse television show, episode, cast, and schedule information.",
+        "access": "No API key",
+        "docs": "https://www.tvmaze.com/api"
+    },
+    {
+        "name": "Star Wars API (SWAPI)",
+        "category": "entertainment",
+        "description": "Explore structured data about Star Wars films, people, planets, and species.",
+        "access": "No API key",
+        "docs": "https://swapi.dev/documentation"
+    },
+    {
+        "name": "GeoNames",
+        "category": "geography",
+        "description": "Search geographic names and access place, postal code, and elevation data.",
+        "access": "Free account required",
+        "docs": "https://www.geonames.org/export/web-services.html"
+    },
+    {
+        "name": "Nominatim",
+        "category": "geography",
+        "description": "Search and reverse-geocode places using OpenStreetMap data.",
+        "access": "No API key; usage policy applies",
+        "docs": "https://nominatim.org/release-docs/latest/api/Overview/"
+    },
+    {
+        "name": "World Bank Indicators API",
+        "category": "geography",
+        "description": "Retrieve development indicators and statistics organized by country.",
+        "access": "No API key",
+        "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation"
+    },
+    {
+        "name": "GitLab REST API",
+        "category": "development",
+        "description": "Interact with GitLab projects, repositories, issues, and users.",
+        "access": "Public access; authentication for private resources",
+        "docs": "https://docs.gitlab.com/api/rest/"
+    },
+    {
+        "name": "Stack Exchange API",
+        "category": "development",
+        "description": "Access questions, answers, tags, and other Stack Exchange network data.",
+        "access": "Public access; quota applies",
+        "docs": "https://api.stackexchange.com/docs"
+    },
+    {
+        "name": "npm Registry API",
+        "category": "development",
+        "description": "Retrieve package metadata from the npm package registry.",
+        "access": "Public access",
+        "docs": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md"
+    },
+    {
+        "name": "DummyJSON",
+        "category": "development",
+        "description": "Practice with mock REST endpoints for products, users, posts, and more.",
+        "access": "No API key",
+        "docs": "https://dummyjson.com/docs"
     }
 ]
